@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Homes</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: rgb(237, 155, 155);
+            font-family: Arial, sans-serif;
+        }
+
+        .main {
+            width: 90%;
+            margin-top: 30px;
+            margin-right: auto;
+            margin-bottom: 30px;
+            margin-left: auto;
+            background: rgb(255, 252, 252);
+            border-radius: 30px;
+        }
+
+        .header {
+            background: rgb(6, 6, 6);
+            padding-top: 20px;
+            padding-right: 40px;
+            padding-bottom: 20px;
+            padding-left: 40px;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+        }
+
+        .logo {
+            color: green;
+            font-size: 38px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .menu {
+            display: inline-block;
+            margin-left: 120px;
+        }
+
+        .menu-link {
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            margin-top: 0;
+            margin-right: 20px;
+            margin-bottom: 0;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        .right-btn {
+            display: inline-block;
+            margin-left: 550px;
+        }
+
+        .buy-btn {
+            padding-top: 12px;
+            padding-right: 28px;
+            padding-bottom: 12px;
+            padding-left: 28px;
+            border: none;
+            border-radius: 30px;
+            background: green;
+            color: rgb(241, 235, 235);
+            font-size: 14px;
+        }
+
+        .mid {
+            background-image: url("https://i.ytimg.com/vi/52_bXWyiKQ8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCPYpLKMhqMOLUUNEcxa8T6AJTCuA");
+            background-size: cover;
+            background-position: center;
+            padding-top: 120px;
+            padding-right: 60px;
+            padding-bottom: 140px;
+            padding-left: 60px;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+        }
+
+        .mid-box {
+            width: 45%;
+            color: rgb(7, 7, 7);
+        }
+
+        .small-btn {
+            background: white;
+            color: green;
+            padding-top: 10px;
+            padding-right: 20px;
+            padding-bottom: 10px;
+            padding-left: 20px;
+            border-radius: 30px;
+            display: inline-block;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .main-heading {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        .main-para {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .explore-btn {
+            padding-top: 14px;
+            padding-right: 30px;
+            padding-bottom: 14px;
+            padding-left: 30px;
+            border: none;
+            border-radius: 30px;
+            background: green;
+            color: white;
+            font-size: 16px;
+        }
+
+        .search-inner input[type="text"] {
+            width: 28%;
+            padding: 12px;
+            font-size: 14px;
+            border: none;
+            outline: none;
+        }
+
+        .search-box {
+            width: 85%;
+            margin-top: -40px;
+            margin-right: auto;
+            margin-bottom: 50px;
+            margin-left: auto;
+            background: rgb(207, 224, 171);
+            padding: 25px;
+            border-radius: 50px;
+        }
+
+        .search-inner {
+            background: white;
+            border-radius: 40px;
+            padding-top: 15px;
+            padding-right: 20px;
+            padding-bottom: 15px;
+            padding-left: 20px;
+        }
+
+        .search-input {
+            width: 28%;
+            padding-top: 12px;
+            padding-right: 12px;
+            padding-bottom: 12px;
+            padding-left: 12px;
+            font-size: 14px;
+        }
+
+        .search-btn {
+            margin-left: 40px;
+            padding-top: 12px;
+            padding-right: 30px;
+            padding-bottom: 12px;
+            padding-left: 30px;
+            border: none;
+            border-radius: 30px;
+            background: green;
+            color: white;
+        }
+
+        .about {
+            padding-top: 40px;
+            padding-right: 60px;
+            padding-bottom: 40px;
+            padding-left: 60px;
+        }
+
+        .about-img {
+            width: 42%;
+            display: inline-block;
+            vertical-align: top;
+        }
+
+        .about-image {
+            width: 100%;
+            border-radius: 20px;
+        }
+
+        .about-text {
+            width: 50%;
+            display: inline-block;
+            margin-left: 40px;
+            vertical-align: top;
+        }
+
+        .about-heading {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .about-para {
+            color: gray;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+
+        .about-btn {
+            padding-top: 14px;
+            padding-right: 30px;
+            padding-bottom: 14px;
+            padding-left: 30px;
+            border: none;
+            border-radius: 30px;
+            background: green;
+            color: white;
+        }
+
+        .bottom-boxes {
+            background: white;
+            padding-top: 60px;
+            padding-right: 60px;
+            padding-bottom: 60px;
+            padding-left: 60px;
+        }
+
+        .bottom-heading {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 40px;
+        }
+
+        .box {
+            width: 30%;
+            background: antiquewhite;
+            border-radius: 25px;
+            display: inline-block;
+            margin-right: 3%;
+            padding-bottom: 25px;
+        }
+
+        .last-child {
+            margin-right: 0;
+        }
+
+        .box-image {
+            width: 100%;
+            border-top-left-radius: 25px;
+            border-top-right-radius: 25px;
+        }
+
+        .box-heading {
+            padding-top: 20px;
+            padding-right: 20px;
+            padding-bottom: 10px;
+            padding-left: 20px;
+            font-size: 24px;
+        }
+
+        .box-para {
+            padding-top: 0;
+            padding-right: 20px;
+            padding-bottom: 20px;
+            padding-left: 20px;
+            color: gray;
+            font-size: 15px;
+        }
+
+        .box-btn {
+            margin-left: 20px;
+            padding-top: 12px;
+            padding-right: 24px;
+            padding-bottom: 12px;
+            padding-left: 24px;
+            border: none;
+            border-radius: 30px;
+            background: green;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+
+        <div class="header">
+
+            <div class="logo">
+                Poulls
+            </div>
+
+            <div class="menu">
+                <a class="menu-link" href="#">Home</a>
+                <a class="menu-link" href="#">Build</a>
+                <a class="menu-link" href="#">Real Estate</a>
+                <a class="menu-link" href="#">Contact</a>
+            </div>
+
+            <div class="right-btn">
+                <input class="buy-btn" type="button" value="Buy">
+            </div>
+
+        </div>
+
+        <div class="mid">
+
+            <div class="mid-box">
+
+                <div class="small-btn">
+                    Green Homes
+                </div>
+
+                <h1 class="main-heading">
+                    Hello Mello Dello Shello Vello
+                </h1>
+
+                <p class="main-para">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                </p>
+
+                <input class="explore-btn" type="button" value="Explore Homes">
+
+            </div>
+
+        </div>
+
+        <div class="search-box">
+
+            <div class="search-inner">
+
+                <input class="search-input" type="text" placeholder="Location">
+
+                <input class="search-input" type="text" placeholder="Select House">
+
+                <input class="search-input" type="text" placeholder="Search">
+
+                <input class="search-btn" type="button" value="Search">
+
+            </div>
+
+        </div>
+
+        <div class="about">
+
+            <div class="about-img">
+                <img class="about-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVvnnWtHC8c0q8Inrl4ZNGqdzYrjFUC0pdcA&s">
+            </div>
+
+            <div class="about-text">
+
+                <h2 class="about-heading">
+                    Welcome on Treepps?
+                </h2>
+
+                <p class="about-para">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                </p>
+
+                <input class="about-btn" type="button" value="Explore">
+
+            </div>
+
+        </div>
+
+        <div class="bottom-boxes">
+
+            <h2 class="bottom-heading">
+                Eco Friendly Homes
+            </h2>
+
+            <div class="box">
+
+                <img class="box-image" src="https://urbanistarchitecture.co.uk/media/pages/blog/building-an-eco-home/77740de695-1679668560/01-sustainable-eco-house-design-1024x.jpg">
+
+                <h3 class="box-heading">
+                    Well Eco Homes
+                </h3>
+
+                <p class="box-para">
+                    Resident Evil wallah
+                </p>
+
+                <input class="box-btn" type="button" value="Learn More">
+
+            </div>
+
+            <div class="box">
+
+                <img class="box-image" src="https://marc-michaels.com/wp-content/uploads/2020/02/modern-gulf-coast-estate-luxury-living-room.png">
+
+                <h3 class="box-heading">
+                    Luxury Living
+                </h3>
+
+                <p class="box-para">
+                    Website wallah
+                </p>
+
+                <input class="box-btn" type="button" value="Agent Cards">
+
+            </div>
+
+            <div class="box last-child">
+
+                <img class="box-image" src="https://is1-3.housingcdn.com/4f2250e8/7478cfa7df39b49fe7cafde560b3d4ce/v0/fs/comfort_tranquil-saligao-goa-comfort_homes.jpeg">
+
+                <h3 class="box-heading">
+                    Comfort Homes
+                </h3>
+
+                <p class="box-para">
+                    Excel wallah
+                </p>
+
+                <input class="box-btn" type="button" value="Contact">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
